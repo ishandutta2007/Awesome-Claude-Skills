@@ -53,6 +53,8 @@
 | [tree-ring-memory](./skills/tree-ring-memory/) | Lifecycle-aware memory capture, recall, evidence, and forgetting for AI-agent projects | Durable project memory, privacy-safe recall |
 | [curlshot](https://github.com/SergiuPogor/curlshot-mcp/tree/main/skills/curlshot) | Screenshot skill for the CurlShot API: capture any public URL (or your own HTML/Markdown) as PNG, JPEG, WebP, PDF or scrolling video, with full-page and device presets | Visual checks, docs screenshots, PDF exports |
 | [looot-skills](https://github.com/loootai/looot-skills) | Skills for the looot data API: work email and phone lookup, email verification, company enrichment, SERP and web pages as markdown, with the price shown before each run | Lead research, enrichment, SERP and web data for agents |
+| [client-update](https://github.com/ChaitanyaKis/freelancer-ops-free/tree/main/client-update) | Turns rough project notes into a short client status update for email, Slack or WhatsApp, including how to explain a delay | Freelancers, agencies, client communication |
+| [invoice-chaser](https://github.com/ChaitanyaKis/freelancer-ops-free/tree/main/invoice-chaser) | Writes the late-payment reminder that fits how overdue an invoice is, plus the next reminder with its send date | Freelancers, unpaid invoices |
 | [write-a-skill](./skills/write-a-skill/) | Creating new agent skills | Extending capabilities |
 | [code-generation](./skills/code-generation/) | Rapid boilerplate and algorithm generation | Prototyping, starting new projects |
 | [prompt-engineering](./skills/prompt-engineering/) | Self-improving prompts and meta-prompting | Complex reasoning tasks |
