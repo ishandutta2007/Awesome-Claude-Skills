@@ -75,6 +75,7 @@
 | [blockchain-smart-contracts](./skills/blockchain-smart-contracts/) | Writing and auditing Solidity/Rust contracts | Web3, DeFi |
 | [graphql-schema](./skills/graphql-schema/) | Designing efficient and scalable GraphQL schemas | API development |
 | [css-animations](./skills/css-animations/) | Creating complex and performant CSS/JS animations | Frontend, UI/UX |
+| [imba-agent](./skills/imba-agent/) | Prepaid IMBA Wallet Agent API & MCP skill (virtual Visa/MC cards, 150+ country eSIMs, gift cards, KYT) | Agentic payments, travel eSIMs, KYT screening |
 
 ## 💡 Creating a New Skill
 
