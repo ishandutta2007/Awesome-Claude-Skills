@@ -75,6 +75,7 @@
 | [blockchain-smart-contracts](./skills/blockchain-smart-contracts/) | Writing and auditing Solidity/Rust contracts | Web3, DeFi |
 | [graphql-schema](./skills/graphql-schema/) | Designing efficient and scalable GraphQL schemas | API development |
 | [css-animations](./skills/css-animations/) | Creating complex and performant CSS/JS animations | Frontend, UI/UX |
+| [taskhold](https://github.com/gettaskhold/taskhold-plugin/tree/main/skills/taskhold) | Agents pick up tasks, report progress and ask questions. You watch the board and answer from it. Paid service (Taskhold) | Hand a list of tasks to Claude Code and watch it work through them; See how far along each agent is when several run at once |
 
 ## 💡 Creating a New Skill
 
