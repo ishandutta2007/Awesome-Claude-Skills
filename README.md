@@ -75,6 +75,7 @@
 | [blockchain-smart-contracts](./skills/blockchain-smart-contracts/) | Writing and auditing Solidity/Rust contracts | Web3, DeFi |
 | [graphql-schema](./skills/graphql-schema/) | Designing efficient and scalable GraphQL schemas | API development |
 | [css-animations](./skills/css-animations/) | Creating complex and performant CSS/JS animations | Frontend, UI/UX |
+| [bankbridge](https://github.com/bankbridge-money/bankbridge/tree/main/skills/bankbridge) | Connect your bank once. Ask Claude, ChatGPT, Cursor or any MCP agent about balances, spending, subscriptions and investments. Paid service (BankBridge) | Ask how much you spent on restaurants last month; List every subscription you are paying for |
 
 ## 💡 Creating a New Skill
 
